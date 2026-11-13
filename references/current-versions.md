@@ -1,7 +1,7 @@
 # Current Versions Reference Table
 
-> **Last updated: March 2026**
-> This is the ONE file to update when refreshing the skill's knowledge.
+> **Last updated: 2026-11-12** (Anthropic rows read from claude.dev, "Which Claude model should you build with?", 2026-11-09, and the Fable 5.2 announcement of the same day)
+> This is the ONE file to update when refreshing the skill's knowledge. **Before trusting the Anthropic rows, read the live sources:** https://claude.dev/sitemap.xml (the newest post's lastmod) and the "Version history" table at https://code.claude.com/docs/en/model-config (the version at which each alias moved). A row here is stale the day either moves.
 
 ---
 
@@ -11,10 +11,11 @@
 
 | Old Reference | Current Model ID | Pricing (Input/Output per M tokens) | Notes |
 |---|---|---|---|
-| `claude-3-opus-20240229`, `claude-3-opus` | `claude-opus-4-6` | $5 / $25 | Frontier reasoning. Optional Fast mode (6x rates). |
-| `claude-3-5-sonnet-20241022`, `claude-3-sonnet-20240229`, `claude-3-5-sonnet` | `claude-sonnet-4-6` | $3 / $15 | Best quality-to-cost ratio. |
-| `claude-3-haiku-20240307`, `claude-3-5-haiku` | `claude-haiku-4-5-20251001` | $1 / $5 | Best for high-throughput, scanning, routing. Extended thinking + tool use supported. |
-| `claude-instant-1.2`, `claude-instant` | Discontinued | — | Migrate to Haiku 4.5. |
+| `claude-3-opus-*`, `claude-opus-4-*`, `claude-opus-5` | `claude-opus-5-5` | $4 / $20 | The default: "Our daily driver for complex coding and knowledge work." Default effort `medium`. Fast mode available. |
+| `claude-fable-5`, `claude-fable-5-1` | `claude-fable-5-2` | $8 / $40 | "The most ambitious, open-ended technical work." Released 2026-11-09; the `fable` alias resolves to it from Claude Code v2.1.321. |
+| `claude-3-5-sonnet-*`, `claude-sonnet-4-*`, `claude-sonnet-5` | `claude-sonnet-5-5` | $2 / $10 | "Fast, capable help with well-scoped tasks." |
+| `claude-3-haiku-*`, `claude-3-5-haiku`, `claude-haiku-4-5*` | `claude-haiku-5-5` | $0.10 / $0.50 up to 100K prompt tokens ($0.50 / $2.50 above) | "High-volume, cost-sensitive tasks": classification, routing, extraction, finding files, reading logs. |
+| `claude-instant-1.2`, `claude-instant` | Discontinued | — | Migrate to Haiku 5.5. |
 
 ### OpenAI (GPT)
 
